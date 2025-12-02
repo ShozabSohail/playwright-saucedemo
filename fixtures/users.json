@@ -1,0 +1,14 @@
+{
+  "password": "secret_sauce",
+  "validUsers": [
+    "standard_user",
+    "problem_user",
+    "performance_glitch_user",
+    "visual_user"
+  ],
+  "lockedUser": "locked_out_user",
+  "invalidUser": {
+    "username": "wrong_user",
+    "password": "wrong_pass"
+  }
+}
